@@ -1,5 +1,3 @@
-Aqui está o README.md ideal para colocar na raiz do repositório do seu portfólio, seguido por ótimas opções de descrição para você usar na bio do projeto.
-
 🌐 Meu Portfólio Pessoal
 Este repositório contém o código-fonte do meu portfólio pessoal de desenvolvimento. O objetivo desta página é centralizar minhas principais informações, empilhar meus projetos acadêmicos e profissionais de forma atraente, além de demonstrar minhas habilidades técnicas atuais em Java, Python, Web Core e minha jornada no curso de Análise e Desenvolvimento de Sistemas (ADS).
 
